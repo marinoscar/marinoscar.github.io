@@ -176,6 +176,8 @@ The result is a simple principle:
 
 > **Centralize governance of the foundation. Federate ownership of the intelligence.**
 
+![Federated ownership of enterprise intelligence](/assets/img/system-of-intelligence-federation-2026.png)
+
 Without central governance, federation becomes fragmentation. Without domain ownership, central governance becomes a bottleneck.
 
 ## A capability that must be funded and staffed
