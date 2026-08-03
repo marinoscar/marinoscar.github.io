@@ -24,6 +24,8 @@ It is not a replacement for existing enterprise architecture. It is the next pro
 
 ## Enterprise AI is a progression
 
+![The progression from governed data to connected enterprise intelligence](/assets/img/system-of-intelligence-progression-2026.png)
+
 Organizations already operate several mature categories of enterprise systems.
 
 **Systems of Record** execute business processes and capture transactions. ERP, CRM, asset-management, financial, and operational applications record what happened.
