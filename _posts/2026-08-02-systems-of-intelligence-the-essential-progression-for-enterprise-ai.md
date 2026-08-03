@@ -18,7 +18,7 @@ Organizations therefore need the ability to connect increasingly powerful AI mod
 
 That capability is the **System of Intelligence**.
 
-> **A System of Intelligence is an enterprise-owned capability that connects governed data, shared business meaning, operational context, policies, and institutional knowledge so AI can support decisions and enable controlled action.**
+> **In my view, a System of Intelligence is an enterprise-owned capability that connects governed data, shared business meaning, operational context, policies, and institutional knowledge so AI can support decisions and enable controlled action.**
 
 It is not a replacement for existing enterprise architecture. It is the next progression.
 
