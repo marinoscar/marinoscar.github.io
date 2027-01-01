@@ -301,7 +301,6 @@ exclude:
   - README.md
   - screenshot.png
   - docs/
-  - mockups/
 
 plugins:
   - jekyll-paginate
