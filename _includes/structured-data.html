@@ -1,6 +1,7 @@
 {%- comment -%}
 JSON-LD structured data: anchors "Oscar Marin" as a Person entity for search
-engines and links the brand site to its social profiles. Site-specific addition
+engines and links the brand site to its social profiles. Posts also get
+BlogPosting + BreadcrumbList; the About page gets ProfilePage. Site-specific addition
 (not upstream Beautiful Jekyll). Included once from head.html.
 {%- endcomment -%}
 <script type="application/ld+json">
@@ -45,6 +46,39 @@ engines and links the brand site to its social profiles. Site-specific addition
       "name": "{{ site.title }}",
       "publisher": { "@id": "{{ '/#person' | absolute_url }}" }
     }
+    {%- if page.id %},
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ page.url | absolute_url }}#article",
+      "mainEntityOfPage": "{{ page.url | absolute_url }}",
+      "url": "{{ page.url | absolute_url }}",
+      "headline": {{ page.title | strip_html | jsonify }},
+      "description": {{ page.share-description | default: page.subtitle | default: page.title | strip_html | jsonify }},
+      {%- assign post_img = page.share-img | default: page.thumbnail-img | default: site.avatar %}
+      "image": "{{ post_img | absolute_url }}",
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{{ page.last-updated | default: page.date | date_to_xmlschema }}",
+      "keywords": {{ page.tags | join: ", " | jsonify }},
+      "inLanguage": "en",
+      "isPartOf": { "@id": "{{ '/#website' | absolute_url }}" },
+      "author": { "@id": "{{ '/#person' | absolute_url }}" },
+      "publisher": { "@id": "{{ '/#person' | absolute_url }}" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "{{ '/blog/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | strip_html | jsonify }} }
+      ]
+    }
+    {%- elsif page.url == "/aboutme/" or page.url == "/aboutme.html" %},
+    {
+      "@type": "ProfilePage",
+      "url": "{{ page.url | absolute_url }}",
+      "mainEntity": { "@id": "{{ '/#person' | absolute_url }}" }
+    }
+    {%- endif %}
   ]
 }
 </script>

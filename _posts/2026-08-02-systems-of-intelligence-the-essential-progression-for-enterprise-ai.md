@@ -2,10 +2,12 @@
 layout: post
 title: "Systems of Intelligence: The Essential Progression for Enterprise AI"
 subtitle: How organizations can progressively connect governed data, shared meaning, enterprise context, and powerful AI models to create trusted decisions and action.
-cover-img: /assets/img/systems-of-intelligence-2026.png
-thumbnail-img: /assets/img/systems-of-intelligence-2026.png
-share-img: /assets/img/systems-of-intelligence-2026.png
-tags: [semantic-models, enterprise-ai, knowledge-graphs, ontologies, systems of intelligence, context layer, decision intelligence]
+share-title: "Systems of Intelligence for Enterprise AI"
+share-description: "What a System of Intelligence is, and how it connects governed data, business meaning, and enterprise context so AI can support trusted decisions."
+cover-img: /assets/img/systems-of-intelligence-2026.jpg
+thumbnail-img: /assets/img/systems-of-intelligence-2026.jpg
+share-img: /assets/img/systems-of-intelligence-2026.jpg
+tags: [semantic-models, enterprise-ai, knowledge-graphs, ontologies, systems-of-intelligence, context-layer, decision-intelligence]
 author: Oscar Marin
 ---
 Frontier AI models are becoming increasingly capable and widely accessible. They can reason, summarize, generate content, write code, and interact with enterprise systems through tools and agents.
@@ -24,7 +26,7 @@ It is not a replacement for existing enterprise architecture. It is the next pro
 
 ## Enterprise AI is a progression
 
-![The progression from governed data to connected enterprise intelligence](/assets/img/system-of-intelligence-progression-2026.png)
+![The progression from governed data to connected enterprise intelligence](/assets/img/system-of-intelligence-progression-2026.webp){: width="1672" height="941" loading="lazy"}
 
 Organizations already operate several mature categories of enterprise systems.
 
@@ -178,7 +180,7 @@ The result is a simple principle:
 
 > **Centralize governance of the foundation. Federate ownership of the intelligence.**
 
-![Federated ownership of enterprise intelligence](/assets/img/system-of-intelligence-federation-2026.png)
+![Federated ownership of enterprise intelligence](/assets/img/system-of-intelligence-federation-2026.webp){: width="1672" height="941" loading="lazy"}
 
 Without central governance, federation becomes fragmentation. Without domain ownership, central governance becomes a bottleneck.
 
@@ -227,3 +229,12 @@ It gives powerful AI models access not only to enterprise data, but also to the 
 > **AI models can be acquired. Enterprise intelligence must be built.**
 
 That is why Systems of Intelligence are becoming an essential progression for enterprise AI.
+
+---
+
+**Related reading**
+
+- [Ontologies at the Center of AI: Why Semantics Will Define Value in 2026]({% post_url 2025-12-31-ontologies-at-the-center-of-ai-why-semantics-will-define-value-in-2026 %})
+- [How Semantic Models Enable Scalable Agentic AI]({% post_url 2025-04-07-semantic-models-enable-scalable-agentic-ai %})
+- [Introduction to Semantic Models and Why They Matter]({% post_url 2025-03-29-introduction-to-semantic-models-and-why-they-matter %})
+- [What is MCP and Why You Should Care]({% post_url 2025-04-30-what-is-mcp-and-why-you-should-care %})

@@ -2,6 +2,8 @@
 layout: post
 title: Introduction to Semantic Models and Why They Matter for the Future of AI Interfaces
 subtitle: How semantic models empower conversational AI to better understand your business.
+share-title: "Semantic Models: Why They Matter for AI"
+share-description: "What semantic models are, why conversational AI fails without them, and how they give AI interfaces an accurate understanding of your business."
 cover-img: /assets/img/semantic-models-01.jpg
 thumbnail-img: /assets/img/semantic-models-01.jpg
 share-img: /assets/img/semantic-models-01.jpg
@@ -70,3 +72,4 @@ As you’ll see in this series, semantic models underpin many advances in agenti
 - [How Semantic Models Enable Scalable Agentic AI]({% post_url 2025-04-07-semantic-models-enable-scalable-agentic-ai %}) — the next post in this series.
 - [What is MCP and Why You Should Care]({% post_url 2025-04-30-what-is-mcp-and-why-you-should-care %})
 - [Ontologies at the Center of AI: Why Semantics Will Define Value in 2026]({% post_url 2025-12-31-ontologies-at-the-center-of-ai-why-semantics-will-define-value-in-2026 %})
+- [Systems of Intelligence: The Essential Progression for Enterprise AI]({% post_url 2026-08-02-systems-of-intelligence-the-essential-progression-for-enterprise-ai %})

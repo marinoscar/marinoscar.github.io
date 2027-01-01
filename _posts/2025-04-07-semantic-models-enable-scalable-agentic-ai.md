@@ -2,6 +2,8 @@
 layout: post
 title: "Enterprise Applications: How Semantic Models Enable Scalable Agentic AI"
 subtitle: Why Semantic Models Are the Backbone of Intelligent, Scalable AI Agents in the Enterprise.
+share-title: "How Semantic Models Enable Scalable Agentic AI"
+share-description: "What agentic AI is, and how semantic models give AI agents the shared context, business rules, and common language they need to scale in the enterprise."
 cover-img: /assets/img/semantic-agent-042025.jpg
 thumbnail-img: /assets/img/semantic-agent-042025.jpg
 share-img: /assets/img/semantic-agent-042025.jpg
@@ -11,13 +13,13 @@ author: Oscar Marin
 
 Semantic models provide enterprise applications with context and meaning required for AI and now it’s time to see that power in action, especially in the context of **agentic AI** – AI systems (or “agents”) that can act autonomously and interact with other systems, for this to become a reality, semantic models are the unsung hero behind scalable AI agents in the enterprise. We’ll define what _agentic AI_ means and walk through how semantic models make these AI agents smarter, more reliable, and scalable across complex business environments. Imagine an AI that not only chats with you but can execute multi-step tasks like a project team member – that’s agentic AI. And semantic models are a key reason such AI can function in a business setting without constant handholding.
 
-**What is Agentic AI?**
+## What is Agentic AI?
 
 First, a quick definition. **Agentic AI** refers to AI systems that have a degree of **agency** – they can make decisions, take actions, and carry out multi-step tasks to achieve a goal, without needing a human prompt at each step. These systems are often composed of multiple AI _agents_ working together or in sequence, often powered by large language models for understanding instructions and breaking down tasks. Unlike a standard chatbot that only responds when asked something, an agentic AI might be told a high-level goal (“Help onboard a new employee”) and then it can plan and execute sub-tasks: sending welcome emails, scheduling training sessions, pulling together relevant documents, and so on, interacting with software or other agents along the way.
 
 This is not sci-fi; it’s an emerging reality. Think of agentic AI as having a **virtual workforce** of bots that can do the busywork or complex coordination that normally requires a team. Microsoft, for example, is experimenting with this via its **Semantic Kernel**, where they orchestrate multiple specialized AI agents (one for scheduling, one for data lookup, one for content generation, etc.) to work in concert. A metaphor used in a Microsoft blog likened a multi-agent system to a restaurant staff: each agent has a specialty (chef, server, cashier) and _“these agents communicate and collaborate seamlessly, like a well-coordinated restaurant team, to tackle complex, multifaceted problems”_. That’s agentic AI in a nutshell: specialized AIs coordinating to achieve larger goals.
 
-**The Role of Semantic Models in Agentic AI**
+## The Role of Semantic Models in Agentic AI
 
 So where do semantic models come in? The short answer: **they provide the knowledge and context that guide these AI agents**. An agent by itself might know _how_ to do things (thanks to its programming or training), but it might not know _what_ or _who_ things are in the context of your business. Semantic models fill that gap by giving agents a map of the enterprise knowledge.
 
@@ -27,7 +29,7 @@ In fact, NVIDIA describes something called an **AI query engine** for agentic AI
 
 Moreover, semantic models impose **business rules and logic** that agents should follow. Agentic AI is powerful, but you don’t want rogue agents making nonsense decisions. The semantic model (especially if combined with an ontology that includes constraints) can act like a guardrail. For instance, if the semantic model knows that “refund” actions above $10,000 require managerial approval, an AI agent handling customer service can be built to check that rule from the model before automatically approving any refund. This is akin to giving the AI a policy manual extracted into machine-readable form.
 
-**Scaling Up: From One Bot to an Army of Agents**
+## Scaling Up: From One Bot to an Army of Agents
 
 One of the promises of agentic AI is scalability – you can deploy numerous AI agents throughout an enterprise, each handling different tasks, and they can even coordinate among themselves. Semantic models make this scalable because they provide a **single source of truth** about data and processes. If every agent plugs into the same semantic model (or set of models), they will all interpret terms and context consistently. It’s like having all your human employees trained on the same playbook and database. Without that, each AI agent might develop its own quirks or misunderstandings, leading to chaos.
 
@@ -39,7 +41,7 @@ To see the impact, consider this real scenario: **automated financial advisors (
 
 Another example: a major retailer could deploy AI agents for supply chain optimization. One agent monitors inventory levels, another monitors weather or news for disruption signals, another handles supplier communications. The semantic model in this case might encompass a **digital twin** of the supply chain – warehouses, routes, supplier contracts, etc. When something happens (shipments delayed due to a port strike), because all agents share this semantic model, the inventory agent understands the impact on “Warehouse A stock”, the ordering agent kicks in to find alternate suppliers for “Product B”, and the customer service agent proactively updates any orders that will be delayed. The semantic relationships (port – affects -> shipments -> affects -> inventory -> affects -> customer orders) are all encoded, allowing the AI agents to foresee second-order effects and react coherently. Without a semantic model linking these, the agents would be siloed and likely miss the chain reaction.
 
-**Expert Insights: Semantic Models Driving Intelligent Agents**
+## Expert Insights: Semantic Models Driving Intelligent Agents
 
 Industry voices are highlighting this synergy. As one AI strategist noted, traditional reports and dashboards helped humans see correlations in data at a glance; now, _“semantic models should be able to drive that same correlation for these AI agents without the step of creating a visual for them to interpret.”_ In essence, the patterns and insights that a human might glean from a well-designed chart can be embedded directly in the knowledge that agents use to make decisions. That means an AI agent doesn’t need to “see” a bar chart of sales vs. target to know Q2 was low; the semantic model can link the concept of sales performance and target thresholds, so the agent _knows_ if something is above or below expectations and can act (maybe trigger an alert or an action plan).
 
@@ -47,7 +49,8 @@ Another perspective comes from the data architecture side: agentic AI works best
 
 We can also look at cutting-edge AI developments: for instance, the emergence of **AutoGPT and similar “autonomous GPT” experiments** in the open-source community. These are early agentic AI prototypes that attempt to use GPT-4 or similar models to plan and execute tasks iteratively. One challenge people found is that these agents can get confused or go in circles if they lack grounding. By integrating a knowledge graph (a type of semantic model), some projects improved the agents’ ability to remember facts and make consistent decisions. It’s a bit like giving the wandering AI a map and compass. In enterprise, we don’t want experiments, we want reliable agents – hence the importance of having that knowledge map from day one.
 
-**Conclusion & Call to Action:**  
+## Conclusion & Call to Action
+
 Semantic models turn AI agents from naive interns into informed, autonomous collaborators. In enterprise applications, this means AI that can truly lighten the load – handling complex workflows, reasoning over business conditions, and coordinating actions – all while adhering to your business knowledge and rules. As AI agents become more prevalent, companies with strong semantic foundations will scale these agents much faster and safer. **What routine tasks or decisions in your business could you hand over to an AI agent if you were confident it “knew” your business as well as a long-time employee?** It’s worth identifying those opportunities now. In our next installment, we’ll look at another transformative shift: moving from traditional APIs to conversational agents as the new paradigm for integrating systems. Stay tuned to see how semantic models and agentic AI contribute to a future where talking to your enterprise systems could be as easy as messaging a colleague.
 
 ---
@@ -57,3 +60,4 @@ Semantic models turn AI agents from naive interns into informed, autonomous coll
 - [Introduction to Semantic Models and Why They Matter]({% post_url 2025-03-29-introduction-to-semantic-models-and-why-they-matter %}) — where this series starts.
 - [What is MCP and Why You Should Care]({% post_url 2025-04-30-what-is-mcp-and-why-you-should-care %})
 - [Ontologies at the Center of AI: Why Semantics Will Define Value in 2026]({% post_url 2025-12-31-ontologies-at-the-center-of-ai-why-semantics-will-define-value-in-2026 %})
+- [Systems of Intelligence: The Essential Progression for Enterprise AI]({% post_url 2026-08-02-systems-of-intelligence-the-essential-progression-for-enterprise-ai %})

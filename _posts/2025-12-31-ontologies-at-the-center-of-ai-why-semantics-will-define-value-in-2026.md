@@ -2,6 +2,8 @@
 layout: post
 title: "Ontologies at the Center of AI: Why Semantics Will Define Value in 2026"
 subtitle: How enterprises can unlock AI value by turning data into shared knowledge through semantic models and knowledge graphs.
+share-title: "Ontologies for Enterprise AI: Why They Matter"
+share-description: "What an ontology is, and how ontologies, semantic models, and knowledge graphs turn enterprise data into shared knowledge that AI can use reliably."
 cover-img: /assets/img/ontologies-enterprise-ai-strategy-2026.jpg
 thumbnail-img: /assets/img/ontologies-enterprise-ai-strategy-2026.jpg
 share-img: /assets/img/ontologies-enterprise-ai-strategy-2026.jpg
@@ -189,3 +191,4 @@ And knowledge starts by defining the nouns and verbs of your enterprise.
 - [Introduction to Semantic Models and Why They Matter]({% post_url 2025-03-29-introduction-to-semantic-models-and-why-they-matter %})
 - [How Semantic Models Enable Scalable Agentic AI]({% post_url 2025-04-07-semantic-models-enable-scalable-agentic-ai %})
 - [What is MCP and Why You Should Care]({% post_url 2025-04-30-what-is-mcp-and-why-you-should-care %})
+- [Systems of Intelligence: The Essential Progression for Enterprise AI]({% post_url 2026-08-02-systems-of-intelligence-the-essential-progression-for-enterprise-ai %})
