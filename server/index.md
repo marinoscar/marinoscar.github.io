@@ -2,6 +2,9 @@
 layout: default
 title: My Self-Hosted Server
 permalink: /server/
+sitemap: false
+head-extra:
+  - noindex.html
 ---
 
 # 🖥️ My Self-Hosted Server

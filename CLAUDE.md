@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-Oscar Marin's personal website (https://marin.cr), a Jekyll site built on the **Beautiful Jekyll** theme (v6.0.1) and deployed via GitHub Pages. The repo includes the entire theme source (`_layouts/`, `_includes/`, `assets/`, `beautiful-jekyll-theme.gemspec`) — it is not consumed as a remote theme — so theme files can be edited directly. `CNAME` maps the site to `marin.cr`.
+Oscar Marin's personal website (https://oscarmarin.ai), a Jekyll site built on the **Beautiful Jekyll** theme (v6.0.1) and deployed via GitHub Pages. The repo includes the entire theme source (`_layouts/`, `_includes/`, `assets/`, `beautiful-jekyll-theme.gemspec`) — it is not consumed as a remote theme — so theme files can be edited directly. `CNAME` maps the site to `oscarmarin.ai`.
 
 ## Local development
 
@@ -37,6 +37,8 @@ Existing posts in `_posts/` follow this shape — match it for new posts:
 layout: post
 title: "..."
 subtitle: ...
+share-title: "..."        # optional <title>/og:title; aim for 45 chars or fewer, " | Oscar Marin" is appended
+share-description: "..."  # meta description; aim for 120-155 chars
 cover-img: /assets/img/<slug>.png
 thumbnail-img: /assets/img/<slug>.png
 share-img: /assets/img/<slug>.png
