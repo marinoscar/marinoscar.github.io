@@ -6,11 +6,12 @@ author: Oscar Marin
 date: 2026-12-31 12:00:00 -0600
 share-title: "From Context to Judgment"
 share-description: "How shared business knowledge helps AI agents make better recommendations, and why people still need to know when to challenge them."
-cover-img: /assets/img/from-context-to-judgment-2026.jpg
-thumbnail-img: /assets/img/from-context-to-judgment-2026.jpg
-share-img: /assets/img/from-context-to-judgment-share-2026.jpg
+thumbnail-img: /assets/img/explainability-traceability-judgment-2026.webp
+share-img: /assets/img/chalkboard-judgment-share-2026.jpg
 tags: [enterprise-ai, systems-of-intelligence, semantic-models, ontologies, human-judgment]
 ---
+![A light bulb, magnifying glass and scales illustrate three questions. Why this advice? Can I verify it? Should I act?](/assets/img/explainability-traceability-judgment-2026.webp){: width="1672" height="941" fetchpriority="high"}
+
 Imagine a field planner gets a call from a supplier. A replacement part for a compressor is running late. For an additional fee, the supplier can get it there three days sooner.
 
 Several wells are offline until the compressor is running again. Paying for faster delivery seems like an easy decision.
@@ -38,8 +39,6 @@ How much of that knowledge would still be available to the next shift if neither
 ## Where a System of Intelligence earns its place
 
 In August, I wrote about [*Systems of Intelligence*](https://oscarmarin.ai/2026-08-02-systems-of-intelligence-the-essential-progression-for-enterprise-ai/). The progression I described starts with a record of what happened, adds shared meaning and connects that knowledge to the decision at hand.
-
-![Faster delivery. Earlier restart? A truck carries a replacement part toward a compressor station while a pipeline valve is tagged for maintenance.](/assets/img/faster-delivery-earlier-restart-2026.webp){: width="1672" height="941" loading="lazy"}
 
 Consider the word *critical*. A compressor can be critical to an operation every day of the year. The value of getting a spare part there a day earlier can change by the hour.
 
@@ -76,8 +75,6 @@ But two people can also get the same wrong answer.
 If the agent recommends standard shipping, I want the planner to see why, check the maintenance schedule it relied on and know when that schedule was last updated. The planner may have learned something on the morning call that hasn’t made it into the system yet.
 
 > **Explainability helps us understand a recommendation. Traceability helps us verify it. Judgment determines whether we should act on it.**
-
-![A light bulb, magnifying glass and scales illustrate three questions. Why this advice? Can I verify it? Should I act?](/assets/img/explainability-traceability-judgment-2026.webp){: width="1672" height="941" loading="lazy"}
 
 ## The Battle for Enterprise Judgment in 2027
 

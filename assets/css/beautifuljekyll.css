@@ -892,6 +892,23 @@ a.btn-ghost {
   padding: 1.5rem;
   z-index: 2;
 }
+/* Keep the chalkboard's three questions legible on the home and blog cards. */
+.post-card[href$="/2026-12-31-from-context-to-judgment/"] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.post-card[href$="/2026-12-31-from-context-to-judgment/"] .img {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 1672 / 941;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.post-card[href$="/2026-12-31-from-context-to-judgment/"] .img::after,
+.post-card[href$="/2026-12-31-from-context-to-judgment/"] .arrow { display: none; }
+.post-card[href$="/2026-12-31-from-context-to-judgment/"] .body { position: static; }
+
 .post-card .meta {
   display: flex;
   gap: 0.625rem;
