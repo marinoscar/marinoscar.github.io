@@ -25,7 +25,6 @@ The `Gemfile` adds `github-pages` and `jemoji` on top of the gemspec. Don't remo
 - `blog/index.html` → paginated post listing (5 per page, `paginate_path: blog/page:num`).
 - `_posts/YYYY-MM-DD-slug.md` → blog posts. Permalink format is `/:year-:month-:day-:title/` (set in `_config.yml`), so the filename date is part of the public URL — renaming a post breaks its link.
 - `food/index.md` → curated restaurant list. Each restaurant heading uses **Kramdown custom IDs** (`### 🍽️ [Name](url) {#slug}`) so anchors stay stable even when emojis or names change. Preserve this pattern when adding entries; recent commits (`e7b7795`) standardized it.
-- `server/index.md` → dashboard of self-hosted services on `*.marin.cr`.
 - `tags.html` → auto-generated tag index from post front-matter `tags: [...]`.
 
 ## Post front-matter conventions
